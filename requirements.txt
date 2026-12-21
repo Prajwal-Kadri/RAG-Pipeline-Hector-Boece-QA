@@ -1,0 +1,17 @@
+numpy
+scikit-learn
+faiss-cpu
+torch
+transformers
+sentence-transformers
+datasets
+huggingface_hub
+rank_bm25
+requests
+matplotlib
+pytest
+openai
+accelerate
+fastapi
+uvicorn
+httpx

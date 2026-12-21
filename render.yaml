@@ -1,0 +1,9 @@
+services:
+  - type: web
+    name: hector-boece-qa
+    runtime: docker
+    dockerfilePath: ./Dockerfile
+    healthCheckPath: /health
+    envVars:
+      - key: CMU_AI_GATEWAY_API_KEY
+        sync: false

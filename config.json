@@ -1,0 +1,47 @@
+{
+  "corpus_dataset": "KarthikPk-04/hector-boece-corpus",
+  "chunk_words": 100,
+  "rrf": {
+    "rrf_k": 60,
+    "candidate_k": 100,
+    "pool_k": 20,
+    "dense_model_name": "sentence-transformers/all-MiniLM-L6-v2"
+  },
+  "bi_encoder": {
+    "model_name": "sentence-transformers/all-MiniLM-L6-v2"
+  },
+  "cross_encoder": {
+    "model_name": "cross-encoder/ms-marco-MiniLM-L-6-v2"
+  },
+  "generation": {
+    "model_name": "us.meta.llama3-1-8b-instruct-v1:0",
+    "top_k_contexts": 10,
+    "num_candidates": 5,
+    "pad_strategy": "repeat",
+    "temperature": 0.7,
+    "seed": 0
+  },
+  "baseline_rag": {
+    "context_reranker": "cross",
+    "prompt": "p1",
+    "answer_reranker": "numsources"
+  },
+  "multihop": {
+    "hop1_k": 5,
+    "top_k_contexts": 10
+  },
+  "abstain": {
+    "nli_model_name": "cross-encoder/nli-deberta-v3-small",
+    "nli_threshold": 0.065,
+    "min_agreement": 0.4,
+    "max_unanswerable_votes": 3
+  },
+  "cite": {
+    "nli_model_name": "cross-encoder/nli-deberta-v3-small",
+    "nli_threshold": 0.25
+  },
+  "answer_rerank": {
+    "likelihood_model_name": "Qwen/Qwen2.5-3B-Instruct",
+    "length_normalize": true
+  }
+}

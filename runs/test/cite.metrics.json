@@ -1,0 +1,41 @@
+{
+  "overall": {
+    "exact_match": 0.35,
+    "mean_precision": 0.5246031746031746,
+    "mean_recall": 0.6666666666666666,
+    "n": 20,
+    "n_sources": 15
+  },
+  "by_type": {
+    "factoid": {
+      "exact_match": 0.6,
+      "mean_precision": 0.75,
+      "mean_recall": 1.0,
+      "n": 5,
+      "n_sources": 5
+    },
+    "complex": {
+      "exact_match": 0.2,
+      "mean_precision": 0.42857142857142855,
+      "mean_recall": 0.6,
+      "n": 5,
+      "n_sources": 5
+    },
+    "multi_hop": {
+      "exact_match": 0.0,
+      "mean_precision": 0.3952380952380953,
+      "mean_recall": 0.4,
+      "n": 5,
+      "n_sources": 5
+    },
+    "unanswerable": {
+      "exact_match": 0.6,
+      "mean_precision": null,
+      "mean_recall": null,
+      "n": 5,
+      "n_sources": 0
+    }
+  },
+  "warnings": [],
+  "false_abstention_rate": 0.0
+}

@@ -1,0 +1,31 @@
+{
+  "rrf": {
+    "rrf_k": 60,
+    "candidate_k": 100,
+    "pool_k": 20,
+    "dense_model_name": "sentence-transformers/all-MiniLM-L6-v2"
+  },
+  "cross_encoder": {"model_name": "cross-encoder/ms-marco-MiniLM-L-6-v2"},
+  "generation": {
+    "model_name": "us.meta.llama3-1-8b-instruct-v1:0",
+    "top_k_contexts": 10,
+    "temperature": 0
+  },
+  "sentence_windows": {
+    "target_words": 100,
+    "overlap_units": 1,
+    "neighbor_units": 1,
+    "context_word_budget": 1000
+  },
+  "general_agent": {
+    "max_calls": 14,
+    "max_seconds": 50,
+    "max_searches": 3,
+    "max_reads": 2,
+    "max_alternatives": 1,
+    "working_words": 2000,
+    "observed_words": 6000,
+    "binding_words": 900,
+    "max_answer_words": 160
+  }
+}

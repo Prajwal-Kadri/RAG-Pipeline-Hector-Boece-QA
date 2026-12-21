@@ -1,0 +1,13 @@
+.git/
+.pytest_cache/
+.cache/
+__pycache__/
+*.pyc
+raw/
+runs/
+docs/
+*.pdf
+.env
+.env.*
+data/questions_review.csv
+data/Pk_corpus.csv

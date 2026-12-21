@@ -1,0 +1,72 @@
+{
+  "source": "data/Pk_corpus.csv",
+  "source_sha256": "c1fa8c557c8a97587f1297ba875cac700424f9749733e7b989700ab716a031c8",
+  "seed": 42,
+  "method": "50/50 stratified by type; original order retained within each split",
+  "splits": {
+    "dev": {
+      "file": "data/questions_dev.jsonl",
+      "ids": [
+        "3",
+        "4",
+        "6",
+        "8",
+        "9",
+        "12",
+        "13",
+        "14",
+        "15",
+        "16",
+        "21",
+        "23",
+        "25",
+        "26",
+        "28",
+        "31",
+        "33",
+        "34",
+        "38",
+        "39"
+      ],
+      "counts": {
+        "factoid": 5,
+        "complex": 5,
+        "multi_hop": 5,
+        "unanswerable": 5
+      },
+      "sha256": "d42d3898342ef17a4705305459e03017ce00392fdc5f57533edebc4b4250538e"
+    },
+    "test": {
+      "file": "data/questions_test.jsonl",
+      "ids": [
+        "1",
+        "2",
+        "5",
+        "7",
+        "10",
+        "11",
+        "17",
+        "18",
+        "19",
+        "20",
+        "22",
+        "24",
+        "27",
+        "29",
+        "30",
+        "32",
+        "35",
+        "36",
+        "37",
+        "40"
+      ],
+      "counts": {
+        "factoid": 5,
+        "complex": 5,
+        "multi_hop": 5,
+        "unanswerable": 5
+      },
+      "sha256": "98e81e971bf68154dcca7f25e1b62f022268ea32b57a1d1d214f1e1f3ddb9392"
+    }
+  }
+}
